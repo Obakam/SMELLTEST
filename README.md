@@ -20,6 +20,11 @@ build step, no internet connection required — open `index.html` in any modern 
 | `contact.html` | Inquiry form, scent-consultation booking, saved requests, FAQ | Form validation, `localStorage` persistence, accordion |
 | `dom-structure.html` | DOM tree diagram and explanation (requirement 10) | Shared behaviour only |
 
+# Site:
+---
+https://obakam.github.io/SMELLTEST
+---
+
 Supporting files:
 
 ```
