@@ -9,6 +9,8 @@ build step, no internet connection required — open `index.html` in any modern 
 
 ---
 
+Published by: TechHaven Global Service
+
 ## 1. Page inventory
 
 | File | Purpose | JavaScript on the page |
